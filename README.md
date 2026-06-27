@@ -1,16 +1,24 @@
-## Hi there 👋
+## Hi there, I'm Noah! 👋
 
-<!--
-**noahxpaul/noahxpaul** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer focused on Python, Backend Development, APIs, Databases, and AI-powered applications.
 
-Here are some ideas to get you started:
+## Skills
+- Python
+- FastAPI
+- SQL
+- PostgreSQL
+- SQLite
+- REST APIs
+- Git/GitHub
+- OpenAI APIs
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Projects
+- Semantic Search Engine
+- Library Management System
+- Student Database System
+- Data Analytics Pipeline
+- AI Applications
+
+## Contact Infomation
+LinkedIn: www.linkedin.com/in/noah-ratcliff-ba9598187
+Email: noahxpaul@icloud.com
